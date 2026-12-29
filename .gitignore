@@ -1,0 +1,9 @@
+cases/
+out/
+case.json
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.docx
+__pycache__/
