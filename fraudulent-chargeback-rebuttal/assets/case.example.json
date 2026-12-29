@@ -1,0 +1,13 @@
+{
+  "merchant": {"name": "Example Store", "email": "support@example.com", "website": "example.com"},
+  "order": {"number": "#1001", "customer": "Jane Sample", "date": "January 5, 2030", "delivered": "January 12, 2030", "filed": "January 20, 2030", "amount": "$40.00 USD", "fee": "$15.00 USD", "deadline": "February 1, 2030", "tracking": "EXAMPLE123"},
+  "opening": "We dispute this chargeback. The evidence below addresses whether the cardholder made this purchase.",
+  "sections": [
+    {"title": "Order Details", "text": "Order placed on the online store.", "bullets": ["Product: Sample item"], "images": [{"path": "", "caption": "Order screenshot"}]},
+    {"title": "Cardholder Identity", "text": "State only the checks your evidence shows.", "images": []},
+    {"title": "Proof of Delivery", "text": "Carrier tracking shows delivery.", "tracking": true, "images": []}
+  ],
+  "timeline": ["January 12, 2030: Delivered"],
+  "summary": ["Replace with facts shown by your evidence."],
+  "closing": "We respectfully request that the dispute be reversed."
+}
