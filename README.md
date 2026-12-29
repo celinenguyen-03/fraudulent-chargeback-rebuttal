@@ -1,4 +1,4 @@
-# Skill Claude: kháng chargeback "Fraudulent"
+# Skill Claude: kháng chargeback lý do "Fraudulent"
 
 Bạn gửi ảnh chụp màn hình của đơn bị khiếu nại, Claude soạn hồ sơ kháng cho bạn (chủ yếu dùng cho Shopify Payments).
 
